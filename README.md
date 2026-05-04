@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**snehamacha3012/snehamacha3012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Sneha, a CSE student passionate about coding and building useful projects.
 
-Here are some ideas to get you started:
+I enjoy working on web development, problem-solving, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning MERN Stack and improving my development skills every day.
+
+---
+
+### Tools & Tech
+
+* HTML, CSS, JavaScript
+* React, Node.js, MongoDB
+* Git & GitHub
+* Java, Python
+
+---
+
+### A Bit About Me
+
+* 💻 I love building useful and real-world projects
+* 🌱 Always learning new technologies
+* 🚀 Interested in software development and innovation
+* ✨ I believe in simple code and smart solutions
