@@ -1,10 +1,8 @@
 ## Hi there 👋
-
-I'm Sneha, a CSE student passionate about coding and building useful projects.
-
-I enjoy working on web development, problem-solving, and learning new technologies.
-
-Currently learning MERN Stack and improving my development skills every day.
+🎓 B.Tech Computer Science Graduate.
+📊Aspiring software developer with a strong interest in technology and problem-solving
+💻 Skilled in Python, SQL, Excel, PowerPoint,Data Visualization & Web Development
+🚀 Building real-world projects and always learning.  
 
 ---
 
